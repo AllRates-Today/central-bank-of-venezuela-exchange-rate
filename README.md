@@ -32,52 +32,52 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by Central Bank of Venezuela — 42 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-22 by Central Bank of Venezuela — 42 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| ANG | VES | buy | 538.05313571 |
-| ANG | VES | sell | 539.40163981 |
-| ARS | VES | buy | 0.5807045 |
-| ARS | VES | sell | 0.5821599 |
-| BOB | VES | buy | 80.06983566 |
-| BOB | VES | sell | 80.27051194 |
-| BRL | VES | buy | 163.99323244 |
-| BRL | VES | sell | 164.40424304 |
-| CAD | VES | buy | 648.88568247 |
-| CAD | VES | sell | 650.51196238 |
-| CLP | VES | buy | 0.9240313 |
-| CLP | VES | sell | 0.92634717 |
-| CNY | VES | buy | 139.96427491 |
-| CNY | VES | sell | 140.31506256 |
-| COP | VES | buy | 0.27160385 |
-| COP | VES | sell | 0.27228456 |
-| CUC | VES | buy | 938.418474 |
-| CUC | VES | sell | 940.7704 |
-| DOP | VES | buy | 15.36124527 |
-| DOP | VES | sell | 15.39974463 |
-| EUR | VES | buy | 1004.2673 |
-| EUR | VES | sell | 1006.7843 |
-| INR | VES | buy | 10.16892032 |
-| INR | VES | sell | 10.19440633 |
-| JPY | VES | buy | 5.80920189 |
-| JPY | VES | sell | 5.82376129 |
-| MXN | VES | buy | 47.0617088 |
-| MXN | VES | sell | 47.17965794 |
-| NIO | VES | buy | 26.35762623 |
-| NIO | VES | sell | 26.42368544 |
-| PEN | VES | buy | 270.76532806 |
-| PEN | VES | sell | 271.4439379 |
-| RUB | VES | buy | 11.25497551 |
-| RUB | VES | sell | 11.28318347 |
-| TRY | VES | buy | 18.29175939 |
-| TRY | VES | sell | 18.3376034 |
-| TTD | VES | buy | 139.4360372 |
-| TTD | VES | sell | 139.78550095 |
-| USD | VES | buy | 938.418474 |
-| USD | VES | sell | 940.7704 |
-| UYU | VES | buy | 22.47116865 |
-| UYU | VES | sell | 22.52748736 |
+| ANG | VES | buy | 542.45320824 |
+| ANG | VES | sell | 543.81274009 |
+| ARS | VES | buy | 0.58149516 |
+| ARS | VES | sell | 0.58295255 |
+| BOB | VES | buy | 80.93179131 |
+| BOB | VES | sell | 81.13462788 |
+| BRL | VES | buy | 166.78583349 |
+| BRL | VES | sell | 167.2038431 |
+| CAD | VES | buy | 657.16394183 |
+| CAD | VES | sell | 658.81096925 |
+| CLP | VES | buy | 0.94320642 |
+| CLP | VES | sell | 0.94557035 |
+| CNY | VES | buy | 141.09624334 |
+| CNY | VES | sell | 141.44986801 |
+| COP | VES | buy | 0.27543207 |
+| COP | VES | sell | 0.27612237 |
+| CUC | VES | buy | 946.0926405 |
+| CUC | VES | sell | 948.4638 |
+| DOP | VES | buy | 15.59407681 |
+| DOP | VES | sell | 15.63315971 |
+| EUR | VES | buy | 1012.6692 |
+| EUR | VES | sell | 1015.2071976 |
+| INR | VES | buy | 10.24353227 |
+| INR | VES | sell | 10.26920528 |
+| JPY | VES | buy | 5.85047887 |
+| JPY | VES | sell | 5.86514173 |
+| MXN | VES | buy | 47.47173252 |
+| MXN | VES | sell | 47.59070929 |
+| NIO | VES | buy | 26.57869699 |
+| NIO | VES | sell | 26.64531027 |
+| PEN | VES | buy | 272.25687496 |
+| PEN | VES | sell | 272.93922302 |
+| RUB | VES | buy | 11.39885758 |
+| RUB | VES | sell | 11.42742614 |
+| TRY | VES | buy | 18.39197986 |
+| TRY | VES | sell | 18.43807505 |
+| TTD | VES | buy | 140.45526811 |
+| TTD | VES | sell | 140.80728633 |
+| USD | VES | buy | 946.0926405 |
+| USD | VES | sell | 948.4638 |
+| UYU | VES | buy | 22.78423659 |
+| UYU | VES | sell | 22.84133994 |
 
 </details>
 
