@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Central Bank of Venezuela — 42 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-23 by Central Bank of Venezuela (the API currently flags this table as stale) — 42 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
